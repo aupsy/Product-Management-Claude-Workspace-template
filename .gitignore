@@ -29,3 +29,7 @@ Thumbs.db
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Private notes (1:1s, notes about people) — never committed
+Private/*
+!Private/README.md

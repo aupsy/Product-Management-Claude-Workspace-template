@@ -13,6 +13,7 @@ A portable, AI-powered PM operating system built on [Claude Code](https://claude
 | `Knowledge/` | Competitive intel, metrics framework, strategy docs, user research |
 | `Projects/` | Active initiative workstreams with structured overviews |
 | `Team/` | Weekly focus docs, team rituals |
+| `Private/` | Your 1:1 prep and logs. Gitignored, never shared |
 | `.claude/skills/` | AI skills you can invoke with `/skill-name` |
 
 ### Skills Available
@@ -27,6 +28,8 @@ A portable, AI-powered PM operating system built on [Claude Code](https://claude
 | `/product-telemetry` | Connects to your telemetry stack and builds calibrated queries |
 | `/hydrate-knowledge` | Bootstraps this workspace from a URL or a folder of existing docs |
 | `/calibrate-metric` | Validates a dashboard metric against your telemetry source of truth |
+| `/prep-1on1` | Preps a 1:1: carries forward open follow-ups and proposes an agenda with question-first openers |
+| `/log-1on1` | Turns your 1:1 notes into follow-ups, decisions, and feedback that the next prep picks up |
 
 ---
 
@@ -54,7 +57,9 @@ The `Knowledge/`, `Customers/`, and `Projects/` folders act as a living knowledg
 │       ├── write-prd/                 ← /write-prd
 │       ├── product-telemetry/         ← /product-telemetry
 │       ├── hydrate-knowledge/         ← /hydrate-knowledge
-│       └── calibrate-metric/          ← /calibrate-metric
+│       ├── calibrate-metric/          ← /calibrate-metric
+│       ├── prep-1on1/                 ← /prep-1on1
+│       └── log-1on1/                  ← /log-1on1
 ├── Analytics/
 │   ├── Weekly Business Review - Instructions.md
 │   ├── Weekly Reports/               ← Auto-generated WBR reports
@@ -70,8 +75,9 @@ The `Knowledge/`, `Customers/`, and `Projects/` folders act as a living knowledg
 │   └── user-research/                ← User research
 ├── Projects/
 │   └── _TEMPLATE-INITIATIVE/         ← Copy for each initiative
-└── Team/
-    └── Weekly Focus Areas/           ← Auto-generated weekly focus docs
+├── Team/
+│   └── Weekly Focus Areas/           ← Auto-generated weekly focus docs
+└── Private/                          ← 1:1 prep and logs (gitignored)
 ```
 ---
 
@@ -139,6 +145,7 @@ Week 4: Run your metrics review with /weekly-business-review. Once connected to 
 
 - **Add context incrementally** — you don't need everything filled in to get value. Start with CLAUDE.md and one customer folder.
 - **Use `/weekly-focus` on Mondays** — it synthesizes your recent emails and project state into a prioritized week plan.
+- **Run `/prep-1on1` before each 1:1 and `/log-1on1` after** — follow-ups carry forward, so the prep gets sharper from the second meeting on.
 - **Run `/feedback-report` weekly** — if you have a customer feedback source, this turns raw data into themes in seconds.
 - **Keep `Projects/` current** — Claude uses it to understand what's in-flight when prioritizing work.
 - **Push to git** — this workspace is designed to live in a git repo. Track your knowledge base changes over time.

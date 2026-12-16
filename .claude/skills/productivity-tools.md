@@ -81,6 +81,7 @@ When no productivity tool is configured:
 
 | Skill | What it pulls |
 |-------|--------------|
+| `/prep-1on1` | Emails, messages, meetings, and calendar involving one person since your last 1:1 — open questions, commitments, decisions |
 | `/weekly-focus` | Recent emails, meetings, and discussions from the past 2 weeks — surfaces open action items, decisions, and escalations |
 | `/weekly-business-review` | Any customer-related discussions or escalations from the past week — adds context to the named customer section |
 | Customer queries ("What's new with Acme?") | Recent meetings or Slack threads mentioning that customer |
